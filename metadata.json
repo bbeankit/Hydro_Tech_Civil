@@ -1,0 +1,6 @@
+{
+  "name": "Hydro Tech Civil",
+  "description": "Professional waterproofing, concrete repairs, and specialty coating solutions for premium industrial, residential, and commercial infrastructure, featuring an interactive estimation engine and live AI technical helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
